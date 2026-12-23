@@ -1,20 +1,39 @@
-<a href="https://gallowforge.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="screens/banner-cap-light.png"><img src="screens/banner-cap-dark.png" width="840" alt="Ali Husain, software engineer and product designer. I build complete systems, from the interface to the infrastructure. Four layers stacked in depth: interface, intelligence, infrastructure and proof."></picture></a>
+<a href="https://gallowforge.dev"><picture><source media="(prefers-color-scheme: light)" srcset="screens/banner-cap-light.png"><img src="screens/banner-cap-dark.png" width="840" alt="Ali Husain, software engineer and product designer. I build complete systems, from the interface to the infrastructure. Four layers stacked in depth: interface, intelligence, infrastructure and proof."></picture></a>
 
 **Software engineer and product designer.** I take software from a blank page to a release on my own: the specification, the interface, the code, the infrastructure it runs on, the tests and the documentation. Specified before it is built, tested before it ships, documented so it runs without me.
 
 **In numbers**
 
-- **5,000+** automated tests across 12 projects, run on every change
-- **4** Apple platforms from one native codebase: iPhone, iPad, Mac and Apple TV
-- **15** self-hosted services in production on a platform I designed and operate
+- **5,000+** automated tests across 12 projects, run on every change; more than 4,600 of them are in the open-source tools below, where one command runs them
+- **4** Apple platforms from one native codebase, live on the App Store: iPhone, iPad, Mac and Apple TV
+- **18** self-hosted services in production on a platform I designed and operate
+
+## On the App Store
+
+- **[Repertory](https://apps.apple.com/us/app/repertory-movie-tv-tracker/id6838458690)**: a film and TV tracker for iPhone, iPad, Mac and Apple TV. Free. [About it](https://gallowforge.dev/repertory/).
+- **[Ethereal](https://gallowforge.dev/ethereal/)**: a daily coach for meals, movement and the day. Version 1.0 is on its way to the App Store.
+
+## Open source
+
+Tools I built for my own work and use every day, each with its tests, its documentation and its releases. The first five open as a live demo in the browser.
+
+- **[Holdfast](https://github.com/gallowforge/holdfast)** · Go. A memory for coding agents in which every fact carries a check that proves it. MCP server and CLI. [Live demo](https://gallowforge.dev/holdfast/)
+- **[Seaward](https://github.com/gallowforge/seaward)** · Go. Which ports on a Linux server can really be reached from outside, and the firewall rule that decides each one. [Live demo](https://gallowforge.dev/seaward/)
+- **[Vesper](https://github.com/gallowforge/vesper)** · Go. A read-only dashboard for a Linux home server: services, backups and alerts on one page that says what needs attention. [Live demo](https://gallowforge.dev/vesper/)
+- **[Ballast](https://github.com/gallowforge/ballast)** · TypeScript. Turns your savings into a monthly salary that lasts. Offline, no account, no server, exact in 40 currencies. [Open the app](https://gallowforge.dev/ballast/)
+- **[Evalbench](https://github.com/gallowforge/evalbench)** · TypeScript and Python. Names the cheapest model that is good enough for your own job: automatic checks, sandboxed code, blind judging. [Live demo](https://gallowforge.dev/evalbench/)
+- **[filmforge](https://github.com/gallowforge/filmforge)** · Python. The technique for making painted films with AI image and video models: nine Claude Code skills, seven tested tools.
+- **[Verbatim](https://github.com/gallowforge/verbatim)** · Python. Every conversation with claude.ai, ChatGPT and Claude Code, kept word for word in one SQLite database you can search.
+- **[bwtidy](https://github.com/gallowforge/bwtidy)** · Python. Audit and tidy a Bitwarden or Vaultwarden vault locally: plan, dry run, confirm, undo.
+- **[agent-guardrails](https://github.com/gallowforge/agent-guardrails)** · Python. A second look before Claude Code runs a risky shell command, plus reviewer and verifier subagents.
 
 ## What I build
 
-- **Native Apple apps.** One SwiftUI codebase across iPhone, iPad, Mac and Apple TV: SwiftData with private iCloud sync, widgets, Live Activities and App Intents, in modular Swift packages with about 700 automated tests.
-- **Web apps, services and tools.** Installable apps that work offline with no account or server, services and command-line tools in Go, Python and TypeScript, engines compiled to WebAssembly. Lighthouse 100 in all four categories; three static Go binaries with no third-party dependencies.
+- **Native Apple apps.** One SwiftUI codebase across iPhone, iPad, Mac and Apple TV: SwiftData with private iCloud sync, widgets, Live Activities and App Intents, in modular Swift packages, live on the App Store.
+- **Web apps, services and tools.** Installable apps that work offline with no account or server, services and command-line tools in Go, Python and TypeScript, engines compiled to WebAssembly. Lighthouse 100 in all four categories on desktop; three static Go binaries with no third-party Go dependencies.
 - **AI and LLM systems.** Model evaluation with rubrics, automatic checks, sandboxed code tests and blind pairwise rating scored with Bradley-Terry ratings; agent memory, tool servers, hooks and reviewer agents. Over 400 agent runs, in coordinated teams of up to 98 agents.
-- **Infrastructure, security and reliability.** Linux, containers, systemd, CI/CD and infrastructure as code with drift checks; DNS over HTTPS with DNSSEC, TLS and a mesh VPN with zero port forwards; nine backup sets restored every week to prove them, 77 alert conditions and 13 uptime probes.
-- **Product design and UX.** Interfaces designed for phone and desktop together, a design system for each product in light and dark, accessibility swept against WCAG 2.1 AA.
+- **Infrastructure, security and reliability.** Linux, containers, systemd, CI/CD and infrastructure as code with drift checks; DNS over HTTPS with DNSSEC, TLS and a mesh VPN with zero port forwards; backups restored every week in a drill to prove them, and monitoring with a dead-man switch on every service.
+- **Product design and UX.** Interfaces designed for phone and desktop together, a design system for each product in light and dark, accessibility checked against WCAG 2.1 AA in the test suite.
 - **Video, audio and creative production.** Films made with AI image and video models and finished in code: a beat tracker written from scratch, broadcast loudness and 4K mastering on the GPU.
 
 ## How I work
@@ -25,6 +44,6 @@
 
 **Background:** Computer Science and Engineering.
 
-**Open to remote work.** Remote, on UTC+3: the full European working day overlaps. Walkthroughs of the work itself are available privately, on request.
+**Open to remote work.** Remote, on UTC+3: the full European working day overlaps. The tools are open source; the two App Store apps are closed source, and I am glad to walk through them on a call.
 
-[Portfolio](https://gallowforge.github.io) · [CV](https://gallowforge.github.io/assets/Ali-Husain-CV.pdf) · [ali@gallowforge.dev](mailto:ali@gallowforge.dev)
+[Portfolio](https://gallowforge.dev) · [CV](https://gallowforge.dev/assets/Ali-Husain-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/gallowforge/) · [ali@gallowforge.dev](mailto:ali@gallowforge.dev)
