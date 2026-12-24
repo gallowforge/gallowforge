@@ -4,7 +4,7 @@
 
 **In numbers**
 
-- **7,000+** automated tests across 12 projects, run on every change; more than 4,900 of them are in the open-source tools below, where one command runs them
+- **8,000+** automated tests across 12 projects, run on every change; more than 5,700 of them are in the open-source tools below, where one command runs them
 - **4** Apple platforms from one native codebase, live on the App Store: iPhone, iPad, Mac and Apple TV
 - **18** self-hosted services in production on a platform I designed and operate
 
