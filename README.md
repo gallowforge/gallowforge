@@ -4,7 +4,7 @@
 
 **In numbers**
 
-- **5,000+** automated tests across 12 projects, run on every change; more than 4,600 of them are in the open-source tools below, where one command runs them
+- **7,000+** automated tests across 12 projects, run on every change; more than 4,600 of them are in the open-source tools below, where one command runs them
 - **4** Apple platforms from one native codebase, live on the App Store: iPhone, iPad, Mac and Apple TV
 - **18** self-hosted services in production on a platform I designed and operate
 
@@ -22,6 +22,7 @@ Tools I built for my own work and use every day, each with its tests, its docume
 - **[Vesper](https://github.com/gallowforge/vesper)** · Go. A read-only dashboard for a Linux home server: services, backups and alerts on one page that says what needs attention. [Live demo](https://gallowforge.dev/vesper/)
 - **[Ballast](https://github.com/gallowforge/ballast)** · TypeScript. Turns your savings into a monthly salary that lasts. Offline, no account, no server, exact in 40 currencies. [Open the app](https://gallowforge.dev/ballast/)
 - **[Evalbench](https://github.com/gallowforge/evalbench)** · TypeScript and Python. Names the cheapest model that is good enough for your own job: automatic checks, sandboxed code, blind judging. [Live demo](https://gallowforge.dev/evalbench/)
+- **[homelab](https://github.com/gallowforge/homelab)** · Bash, systemd and Docker Compose. A home server kept as code: backups verified as they are written and restored in a weekly drill, drift checks, and one alert per problem.
 - **[filmforge](https://github.com/gallowforge/filmforge)** · Python. The technique for making painted films with AI image and video models: nine Claude Code skills, seven tested tools.
 - **[Verbatim](https://github.com/gallowforge/verbatim)** · Python. Every conversation with claude.ai, ChatGPT and Claude Code, kept word for word in one SQLite database you can search.
 - **[bwtidy](https://github.com/gallowforge/bwtidy)** · Python. Audit and tidy a Bitwarden or Vaultwarden vault locally: plan, dry run, confirm, undo.
