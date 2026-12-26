@@ -8,7 +8,7 @@
 - **4** Apple platforms from one native codebase, live on the App Store: iPhone, iPad, Mac and Apple TV
 - **18** self-hosted services in production on a platform I designed and operate
 
-## On the App Store
+## Apple apps
 
 - **[Repertory](https://apps.apple.com/us/app/repertory-movie-tv-tracker/id6838458690)**: a film and TV tracker for iPhone, iPad, Mac and Apple TV. Free. [About it](https://gallowforge.dev/repertory/).
 - **[Ethereal](https://gallowforge.dev/ethereal/)**: a daily coach for meals, movement and the day. Version 1.0 is on its way to the App Store.
@@ -37,8 +37,8 @@ Tools I built for my own work and use every day, each with its tests, its docume
 
 - **Native Apple apps.** One SwiftUI codebase across iPhone, iPad, Mac and Apple TV: SwiftData with private iCloud sync, widgets, Live Activities and App Intents, in modular Swift packages, live on the App Store.
 - **Web apps, services and tools.** Installable apps that work offline with no account or server, services and command-line tools in Go, Python and TypeScript, engines compiled to WebAssembly. Lighthouse 100 in all four categories on desktop; three static Go binaries with no third-party Go dependencies.
-- **AI and LLM systems.** Model evaluation with rubrics, automatic checks, sandboxed code tests and blind pairwise rating scored with Bradley-Terry ratings; agent memory, tool servers, hooks and reviewer agents. Over 400 agent runs, in coordinated teams of up to 98 agents.
-- **Infrastructure, security and reliability.** Linux, containers, systemd, CI/CD and infrastructure as code with drift checks; DNS over HTTPS with DNSSEC, TLS and a mesh VPN with zero port forwards; backups restored every week in a drill to prove them, and monitoring with a dead-man switch on every service.
+- **AI and LLM systems.** Model evaluation with rubrics, automatic checks, sandboxed code tests and blind pairwise rating scored with Bradley-Terry ratings; agent memory, tool servers, hooks and reviewer agents. Over 400 agent runs, in coordinated teams of up to 199 agents.
+- **Infrastructure, security and reliability.** Linux, containers, systemd, CI/CD and infrastructure as code with drift checks; DNS over HTTPS with DNSSEC, TLS and a mesh VPN with zero port forwards; backups restored every week in a drill to prove them, and monitoring on every service, with an outside dead-man switch watching the server itself.
 - **Product design and UX.** Interfaces designed for phone and desktop together, a design system for each product in light and dark, accessibility checked against WCAG 2.1 AA in the test suite.
 - **Video, audio and creative production.** Films made with AI image and video models and finished in code: a beat tracker written from scratch, broadcast loudness and 4K mastering on the GPU.
 
@@ -50,6 +50,6 @@ Tools I built for my own work and use every day, each with its tests, its docume
 
 **Background:** Computer Science and Engineering.
 
-**Open to remote work.** Remote, on UTC+3: the full European working day overlaps. The tools are open source; the two App Store apps are closed source, and I am glad to walk through them on a call.
+**Open to remote work.** Remote, on UTC+3: the full European working day overlaps. The tools are open source; the two Apple apps, Repertory and Ethereal, are closed source, and I am glad to walk through them on a call.
 
 [Portfolio](https://gallowforge.dev) · [CV](https://gallowforge.dev/assets/Ali-Husain-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/gallowforge/) · [ali@gallowforge.dev](mailto:ali@gallowforge.dev)
