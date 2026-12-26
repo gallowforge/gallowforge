@@ -33,6 +33,7 @@ Tools I built for my own work and use every day, each with its tests, its docume
 - **[ArchiveBox](https://github.com/ArchiveBox/ArchiveBox/pull/2081)** · Shell. A self-hosted web archive. Its installer runs nothing when the download is cut short, instead of a part of the setup.
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7326)** (CNCF) · Go. A security scanner for Kubernetes. The Helm charts of a cloned repository can no longer lead a scan to files outside that repository.
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7489)** (CNCF) · Go. Its list of control inputs shows what a scan really uses when the configuration file is empty.
+- **[Kubescape](https://github.com/kubescape/kubescape/pull/7534)** (CNCF) · Go. Its own tests no longer replace the policies cached in your home folder with mocks.
 
 ## What I build
 
