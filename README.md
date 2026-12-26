@@ -31,6 +31,7 @@ Tools I built for my own work and use every day, each with its tests, its docume
 ### Merged in other projects
 
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7326)** (CNCF) · Go. A security scanner for Kubernetes. The Helm charts of a cloned repository can no longer lead a scan to files outside that repository.
+- **[Kubescape](https://github.com/kubescape/kubescape/pull/7489)** (CNCF) · Go. Its list of control inputs shows what a scan really uses when the configuration file is empty.
 
 ## What I build
 
