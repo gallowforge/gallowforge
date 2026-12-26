@@ -28,6 +28,10 @@ Tools I built for my own work and use every day, each with its tests, its docume
 - **[bwtidy](https://github.com/gallowforge/bwtidy)** · Python. Audit and tidy a Bitwarden or Vaultwarden vault locally: plan, dry run, confirm, undo.
 - **[agent-guardrails](https://github.com/gallowforge/agent-guardrails)** · Python. A second look before Claude Code runs a risky shell command, plus reviewer and verifier subagents.
 
+### Merged in other projects
+
+- **[Kubescape](https://github.com/kubescape/kubescape/pull/7326)** (CNCF) · Go. A security scanner for Kubernetes. The Helm charts of a cloned repository can no longer lead a scan to files outside that repository.
+
 ## What I build
 
 - **Native Apple apps.** One SwiftUI codebase across iPhone, iPad, Mac and Apple TV: SwiftData with private iCloud sync, widgets, Live Activities and App Intents, in modular Swift packages, live on the App Store.
