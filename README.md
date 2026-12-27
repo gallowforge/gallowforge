@@ -34,6 +34,7 @@ Tools I built for my own work and use every day, each with its tests, its docume
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7326)** (CNCF) · Go. A security scanner for Kubernetes. A scan of a cloned repository now refuses a Helm chart that links to files outside it.
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7489)** (CNCF) · Go. Its list of control inputs shows what a scan really uses when the configuration file is empty.
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7534)** (CNCF) · Go. Its own tests no longer replace the policies cached in your home folder with mocks.
+- **[Easegress](https://github.com/easegress-io/easegress/pull/1540)** (CNCF) · Shell. Routes traffic between web services. Its installer, too, runs nothing when the download is cut short.
 
 ## What I build
 
