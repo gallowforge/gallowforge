@@ -35,7 +35,7 @@ Tools I built for my own work and use every day, each with its tests, its docume
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7489)** (CNCF) · Go. Its list of control inputs shows what a scan really uses when the configuration file is empty.
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7534)** (CNCF) · Go. Its own tests no longer replace the policies cached in your home folder with mocks.
 - **[Easegress](https://github.com/easegress-io/easegress/pull/1540)** (CNCF) · Shell. Routes traffic between web services. Its installer, too, runs nothing when the download is cut short.
-- **[Moon and Proto](https://github.com/moonrepo/website/pull/53)** · Shell. A build tool and a version manager for developers. Neither installer runs a half-finished download any more.
+- **[Moon and Proto](https://github.com/moonrepo/moon/pull/2897)** · Shell. A build tool and a version manager for developers. Neither installer runs a half-finished download any more, in both repositories that hold them ([the other one](https://github.com/moonrepo/website/pull/53)).
 - **[Porter](https://github.com/getporter/porter/pull/3758)** (CNCF) · Shell. Packs an application with everything needed to install it. Neither of its installers leaves a half-finished setup behind.
 
 ## What I build
