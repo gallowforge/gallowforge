@@ -11,7 +11,7 @@
 ## Apple apps
 
 - **[Repertory](https://apps.apple.com/us/app/repertory-movie-tv-tracker/id6838458690)**: a film and TV tracker for iPhone, iPad, Mac and Apple TV. Free. [About it](https://gallowforge.dev/repertory/).
-- **[Ethereal](https://gallowforge.dev/ethereal/)**: a daily coach for meals, movement and the day. Version 1.0 is on its way to the App Store.
+- **[Ethereal](https://gallowforge.dev/ethereal/)**: a daily coach for meals, movement and the day: 473 recipes, 162 animated home exercises, no account. Version 1.0, for iPhone and iPad, is on its way to the App Store; Mac and Apple TV come next.
 
 ## Open source
 
