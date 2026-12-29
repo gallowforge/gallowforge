@@ -39,6 +39,7 @@ Tools I built for my own work and use every day, each with its tests, its docume
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7512)** (CNCF) · Go. Its server for AI agents lists the settings a scan really uses when the configuration is empty.
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7626)** (CNCF) · Go. A scan started by an AI agent uses the settings stored in the cluster, the same ones the list shows.
 - **[Kubescape](https://github.com/kubescape/kubescape/pull/7625)** (CNCF) · Shell. Its documented install command fails when nothing arrives, instead of ending in success.
+- **[nginx-proxy](https://github.com/nginx-proxy/nginx-proxy/pull/2817)** · Shell. A reverse proxy for Docker. The certificate its tests trust was about to expire and take 118 of 478 tests with it; it is renewed, and the tests ran with the clock moved to prove it.
 - **[Backrest](https://github.com/garethgeorge/backrest/pull/1558)** · Shell. A web interface for restic backups. An upgrade whose download is cut short no longer removes the old version without installing the new one.
 - **[Easegress](https://github.com/easegress-io/easegress/pull/1540)** (CNCF) · Shell. Routes traffic between web services. Its installer, too, runs nothing when the download is cut short.
 - **[Moon and Proto](https://github.com/moonrepo/moon/pull/2897)** · Shell. A build tool and a version manager for developers. Neither installer runs a half-finished download any more, in both repositories that hold them ([the other one](https://github.com/moonrepo/website/pull/53)).
