@@ -10,7 +10,9 @@
 
 ## Apple apps
 
-- **[Repertory](https://apps.apple.com/us/app/repertory-movie-tv-tracker/id6838458690)**: a film and TV tracker for iPhone, iPad, Mac and Apple TV. Free. [About it](https://gallowforge.dev/repertory/).
+<a href="https://gallowforge.dev/repertory/"><picture><source media="(prefers-color-scheme: light)" srcset="screens/repertory-light.jpg"><img src="screens/repertory-dark.jpg" width="840" alt="Repertory on Apple TV, Mac, iPad and iPhone. Every film. Every series. Every night you loved."></picture></a><br><sub>Film and series art from TMDB.</sub>
+
+- **[Repertory](https://apps.apple.com/us/app/repertory-movie-tv-tracker/id6838458690)**: a diary and watchlist for every film and series, on iPhone, iPad, Mac and Apple TV. One tap logs a film, every series picks up where you left off, and it all syncs through your own iCloud. No account, no ads, no tracking. Free on the App Store. [See its site](https://gallowforge.dev/repertory/).
 - **[Ethereal](https://gallowforge.dev/ethereal/)**: a daily coach for meals, movement and the day: 473 recipes, 162 animated home exercises, no account. Version 1.0, for iPhone and iPad, is on its way to the App Store; Mac and Apple TV come next.
 
 ## Open source
